@@ -57,7 +57,7 @@ class MainApp:
         else:
             print(f"Imagem não encontrada em: {caminho_imagem}")
 
-        tk.Label(frame_top, text="Atualização de Custo", font=("Segoe UI", 16, "bold"), 
+        tk.Label(frame_top, text="Atualização de Custo de Transferência", font=("Segoe UI", 16, "bold"), 
                  bg="#f0f2f5", fg="#333").pack(pady=5)
 
         # --- CORPO ---

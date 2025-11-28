@@ -9,9 +9,7 @@ Criar uma solução "One-Click" integrada ao ambiente Winthor para alterar o par
 - **Filtro (Target):** Apenas clientes códigos **7607** e **7609**.
 - **Mapeamento:**
     - Filial 2 Rondônia -> C
-    - Filial 24 Guajará- -> CUSTO_REPOSICAO
-    - Filial 3 (Norte)  -> CUSTO_ULT_ENTRADA
-    - Outros -> CUSTO_PADRAO
+    - Filial 24 Guajará-Mirim -> V
 
 ## 3. Requisitos de Infraestrutura (Crítico)
 - O software deve rodar em servidores legados com arquitetura **Windows 32-bits**.

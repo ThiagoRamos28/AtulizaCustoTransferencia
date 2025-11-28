@@ -2,11 +2,11 @@
 import os
 
 DB_CONFIG = {
-    "user": "",                     # Ex: Usuario
-    "password": "",                 # A senha real
-    "host": "000.000.000.000",      # O IP do servidor
-    "port": "1521",                 # Porta padrão
-    "service_name": "",             # O nome do serviço (SID)
+    "user": "******",                     # Ex: Usuario
+    "password": "**********",             # A senha real
+    "host": "***.***.*.*",                # O IP do servidor
+    "port": "1521",                       # Porta padrão
+    "service_name": "****",               # O nome do serviço (SID)
     "client_path": None 
 }
 
@@ -20,6 +20,6 @@ REGRAS_CUSTO = {
 }
 
 # Textos da Aplicação
-APP_TITLE = "Gerenciador de Custos - DisdalTECH"
+APP_TITLE = "Gerenciador de Custos de Transferência - DisdalTECH"
 APP_FOOTER = "Desenvolvido por DisdalTECH v_1.00"
 APP_SLOGAN = "2025 - Todos os direitos reservados"
