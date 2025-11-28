@@ -1,0 +1,24 @@
+# --- Ambientes Virtuais ---
+venv/
+.venv/
+venv32/
+env/
+
+# --- Arquivos Temporários do Python ---
+__pycache__/
+*.pyc
+
+# --- PyInstaller (O executável e lixo de build) ---
+/build
+/dist
+*.spec
+
+# --- Arquivos de Sistema/IDE (Opcional mas recomendado) ---
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# --- Nossas pastas temporárias de instalação ---
+tmp_install/
+tmp/
